@@ -1,4 +1,4 @@
-I will share my notes about linux, networking, and different concepts in this repo.
+I will share my notes about linux, and different concepts in this repo.
 
 Below I will provide resources that I find helpful.
 
