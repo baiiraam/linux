@@ -8,4 +8,7 @@ Learn Linux TV - https://www.youtube.com/@LearnLinuxTV
 Gnu Linux Pro - https://basis.gnulinux.pro/ru/latest/  
 Djeada, linux notes - https://github.com/djeada/Linux-Notes  
 Tutorial Linux - https://www.youtube.com/@tutoriaLinux  
-Prosto Devops - https://www.youtube.com/@prosto_devops
+Prosto Devops - https://www.youtube.com/@prosto_devops  
+
+below is a hidden gem:  
+RomNero - https://www.youtube.com/@RomNero  
